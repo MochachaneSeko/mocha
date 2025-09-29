@@ -1,0 +1,139 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+background-color: #f0f8ff;
+text-align:center ;
+}
+p{ font-size: 20px;
+  width: 60%;
+  margin: 0 auto;
+}
+
+header {
+  background: #87bac3;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  padding: 20px;
+}
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  text-align: center;
+margin: 0 auto;
+border: 3px rgb(117, 117, 243);
+}
+grid-items {
+  background-color:rgb(12, 39, 59) ;
+  text-align: center;
+  
+  
+}
+img:hover {
+  opacity:0,9;
+  transition:opacity 6.3s ease-in-out;
+}
+.flex-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background-color: lightgray;
+  text-align: center;  
+  margin: 60%;
+  margin-top: auto;
+  
+ 
+  
+}
+
+.box {
+  background-color: #4682b4;
+  color: white;
+  padding: 20px;
+     flex: 1;             
+  margin: 5px;
+  border-radius: 10px;
+  box-sizing: content-box;
+
+
+
+}
+
+.carousel-container {
+  width: 300px;
+  margin: auto;
+  overflow: hidden;
+  position: relative;
+  border-radius: 10px;
+}
+
+input[type="radio"] {
+  display: none;
+}
+
+.slides {
+  display: flex;
+  width: 500%;
+  transition: transform 0.5s ease;
+}
+
+.slide {
+  width: 20%;
+  flex-shrink: 0;
+}
+
+.slide img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+}
+
+
+#slide1:checked ~ .slides { transform: translateX(0%); }
+#slide2:checked ~ .slides { transform: translateX(-20%); }
+#slide3:checked ~ .slides { transform: translateX(-40%); }
+#slide4:checked ~ .slides { transform: translateX(-60%); }
+#slide5:checked ~ .slides { transform: translateX(-80%); }
+
+
+.navigation {
+  text-align: center;
+    margin-top: 10px;
+}
+
+.navigation label {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  background-color: #ccc;
+  border-radius: 50%;
+  margin: 0 4px;
+  cursor: pointer;
+}
+
+.navigation label:hover {
+  background-color: #666;
+}
+
+
+@media screen and (max-width: 600px) {
+  .grid-container {
+    grid-template-columns: 1fr;
+  }
+
+}
